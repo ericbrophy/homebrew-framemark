@@ -25,6 +25,7 @@ open it, and drag Framemark to Applications.
 | Control+Option+4 | An area |
 | Control+Option+3 | The full screen |
 | Control+Option+5 | A window |
+| Control+Option+6 | A scrolling area: select it, scroll down by hand, then click Done |
 
 You can change these in Framemark's settings.
 
