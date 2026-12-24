@@ -1,6 +1,6 @@
 cask "framemark" do
-  version "1.0"
-  sha256 "0701eda4af4a5a33f406f2857a0557340ba49718357a2a4bba833e01a412d7b8"
+  version "1.1"
+  sha256 "4f8f750eb91b69039f7dc36568f397f120e6dbec1c5cfa75531ca8b52742f618"
 
   url "https://github.com/ericbrophy/homebrew-framemark/releases/download/v#{version}/framemark-#{version}.zip"
   name "Framemark"
