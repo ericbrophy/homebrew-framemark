@@ -4,7 +4,7 @@ cask "framemark" do
 
   url "https://github.com/ericbrophy/homebrew-framemark/releases/download/v#{version}/framemark-#{version}.zip"
   name "Framemark"
-  desc "Screenshot and annotation app that never uses the network"
+  desc "Screenshot and annotation app that keeps screenshots under your control"
   homepage "https://github.com/ericbrophy/homebrew-framemark"
 
   livecheck do
@@ -18,7 +18,10 @@ cask "framemark" do
 
   uninstall quit: "com.ericbrophy.framemark"
 
-  zap trash: "~/Library/Containers/com.ericbrophy.framemark"
+  zap trash: [
+    "~/Library/Containers/com.ericbrophy.framemark",
+    "~/Library/Containers/com.ericbrophy.framemark.UpdateChecker",
+  ]
 
   caveats <<~EOS
     Framemark runs from the menu bar. On first launch, allow Screen Recording in

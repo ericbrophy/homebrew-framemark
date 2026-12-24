@@ -1,6 +1,9 @@
 # homebrew-framemark
 
-Homebrew tap for Framemark, a screenshot and annotation app for macOS 14 or later. It has no network access.
+Homebrew tap for Framemark, a screenshot and annotation app for macOS 14 or later.
+
+The app itself has no network access. Once a day, a separate small program inside it asks GitHub for the newest version
+number, and sends nothing else. You can turn that off in the settings.
 
 This repository holds only the finished app. The source code is private.
 
